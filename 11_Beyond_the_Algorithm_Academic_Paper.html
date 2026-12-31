@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beyond the Algorithm | Soumya Srujan Pati</title>
+<style>
+  :root {
+    --ink: #0f172a;
+    --ink-soft: #334155;
+    --ink-mute: #64748b;
+    --surface: #ffffff;
+    --off: #f8fafc;
+    --border: #e2e8f0;
+    --primary: #1e3a8a;
+    --radius: 12px;
+    --radius-lg: 20px;
+    --shadow: 0 2px 16px rgba(15,23,42,.07);
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-serif: Georgia, 'Times New Roman', serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body { font-family: var(--font-serif); background: var(--surface); color: var(--ink); line-height: 1.8; -webkit-font-smoothing: antialiased; }
+  .container { max-width: 820px; margin: 0 auto; padding: 40px 20px; }
+  .article-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 60px 70px; box-shadow: 0 2px 16px rgba(15,23,42,.07); }
+  .meta-tag { font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; color: var(--primary); margin-bottom: 16px; display: inline-block; }
+  h1 { font-size: 34px; line-height: 1.2; margin-bottom: 16px; color: var(--ink); }
+  h1 .subtitle { display: block; font-size: 17px; font-weight: 400; color: var(--ink-soft); margin-top: 8px; font-family: var(--font-sans); }
+  .meta-grid { display: flex; gap: 16px; margin-bottom: 32px; flex-wrap: wrap; }
+  .meta-item { padding: 6px 14px; border-radius: 99px; font-size: 12px; font-weight: 600; border: 1px solid var(--border); color: var(--ink-soft); background: var(--off); }
+  .meta-item.primary { border-color: var(--primary); color: var(--primary); background: rgba(30,58,138,.05); }
+  h2 { font-size: 21px; margin-top: 40px; margin-bottom: 12px; color: var(--primary); border-left: 4px solid var(--primary); padding-left: 14px; font-family: var(--font-sans); }
+  h3 { font-size: 17px; margin-top: 28px; margin-bottom: 8px; color: var(--ink-soft); }
+  p { margin: 14px 0; text-align: left; }
+  blockquote { border-left: 4px solid var(--primary); margin: 20px 0; padding: 12px 24px; background: var(--off); color: var(--ink-mute); font-style: italic; border-radius: 0 8px 8px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 24px 0; font-size: 13px; }
+  th { background: var(--primary); color: #ffffff; padding: 10px; text-align: left; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .5px; }
+  td { border: 1px solid var(--border); padding: 9px; vertical-align: top; }
+  tr:nth-child(even) { background: var(--off); }
+  .author-line { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 13px; color: var(--ink-mute); display: flex; gap: 20px; flex-wrap: wrap; }
+  .author-line strong { color: var(--ink); }
+  .back-link { margin-top: 32px; display: inline-flex; align-items: center; gap: 8px; color: var(--primary); font-weight: 600; text-decoration: none; font-size: 14px; }
+  .back-link:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .article-card { padding: 32px 24px; }
+    h1 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="article-card">
+    <span class="meta-tag">Professional Writing Portfolio</span>
+    <h1>Beyond the Algorithm<br><span class="subtitle">Human Agency, Epistemic Loss, and Hybridity in AI-Driven Literature</span></h1>
+    <div class="meta-grid">
+      <span class="meta-item primary">Academic Paper</span>
+      <span class="meta-item">5 sections</span>
+      <span class="meta-item">Digital Humanities</span>
+      <span class="meta-item">AI &amp; Authorship</span>
+    </div>
+
+    <h2>Abstract</h2>
+    <p>The integration of Large Language Models (LLMs) and generative artificial intelligence into literary production has unsettled foundational paradigms of authorship, artistic intentionality, and cultural memory. While computational linguistics offers unprecedented capabilities in cross-lingual translation, archival indexing, and generative narrative synthesis, it concurrently introduces critical epistemic risks. This paper interrogates the ontological shift from human-authored literature to algorithmic text generation, examining how automated curation risks reinforcing Anglo-Western linguistic hegemony, flattening vernacular idioms, and alienating marginalized oral narrative traditions. Drawing upon Walter Ong's oral-literate framework alongside contemporary digital humanities critiques (Broussard, Hayles), this study evaluates the friction between statistical token prediction and lived human affect. Furthermore, it scrutinizes the ethical imperatives surrounding algorithmic copyright infringement, synthetic disinformation, and the homogenisation of poetic nuance. Rather than positing an irreconcilable dichotomy between technology and art, this paper articulates a theoretical model for 'hybrid co-creation'—repositioning AI as an augmentative heuristic instrument that operates strictly under human artistic and ethical governance. In doing so, this study argues for the preservation of literature as an irreplaceable site of subjective vulnerability, ethical resistance, and existential testimony.</p>
+    <p><strong>Keywords:</strong> Generative AI, Algorithmic Hegemony, Digital Humanities, Authorship Ontology, Hybrid Storytelling, Epistemic Preservation.</p>
+
+    <h2>1. Introduction: The Disruption of Literary Authorship</h2>
+    <p>The emergence of deep learning transformer architectures has transformed literature from a solitary human confrontation with language into an automated engineering output. Where literature once demanded the expenditure of personal grief, moral reckoning, and somatic experience, synthetic text generation requires only a prompt and statistical probability. This shift forces literary scholars to reconsider the foundational query posed by Michel Foucault in 1969: 'What is an Author?' When a machine generates a sonnet or a psychological thriller, who bears the aesthetic and moral responsibility of the narrative?</p>
+
+    <h2>2. The Ontological Rupture: Probability vs. Lived Experience</h2>
+    <p>Large Language Models operate through mathematical token prediction—calculating the statistical likelihood of token n+1 given the context window. However, literary brilliance rarely resides in the statistically probable. As Theodor Adorno noted in <em>Aesthetic Theory</em>, art is defined by its resistance to standardized exchange value. When an algorithm predicts text, it optimizes for the median of its training corpus, inevitably producing high-functioning pastiche. Human literature, conversely, originates in the necessary friction of consciousness: trauma, mortality, biological vulnerability, and political resistance.</p>
+
+    <h2>3. Linguistic Hegemony and the Flattening of Vernaculars</h2>
+    <p>A profound danger of centralized LLMs is their reinforcement of linguistic and cultural hegemony. Trained predominantly on digitized Anglo-American web corpora, these models encode Western epistemological assumptions, idiom structures, and rhetorical forms. When applied to non-Western or postcolonial literatures—such as Indian vernacular traditions (Odia, Bengali, Hindi)—algorithmic translation frequently strips away dialectal cadence, indigenous metaphor, and regional subtext, subsuming vernacular richness into homogenized global English.</p>
+
+    <h2>4. The Hybrid Co-Creation Paradigm</h2>
+    <p>Rather than succumbing to techno-pessimistic luddism or naive techno-utopianism, this study proposes a framework of 'Augmented Authorship.' In this model, AI functions as a heuristic collaborator—assisting writers with structural permutations, combinatorial ideation, and rapid archival retrieval—while human intentionality retains sovereign control over emotional resonance, political subtext, and ethical accountability.</p>
+
+    <h2>5. Conclusion: Literature as the Sanctuary of the Finite</h2>
+    <p>Ultimately, literature cannot be automated because it is an artifact of biological finitude. A machine cannot mourn because it cannot experience death; it cannot express courage because it risks no consequence. As synthetic media floods the cultural ecosystem, the primary role of literature will not be computational efficiency, but the preservation of authentic human vulnerability.</p>
+
+    <h2>Works Cited</h2>
+    <ul>
+      <li>Adorno, Theodor W. <em>Aesthetic Theory</em>. Translated by Robert Hullot-Kentor, U of Minnesota P, 1997.</li>
+      <li>Broussard, Meredith. <em>Artificial Unintelligence: How Computers Misunderstand the World</em>. MIT Press, 2018.</li>
+      <li>Foucault, Michel. 'What is an Author?' <em>Language, Counter-Memory, Practice</em>. Cornell UP, 1977, pp. 113-138.</li>
+      <li>Hayles, N. Katherine. <em>How We Became Posthuman</em>. U of Chicago P, 1999.</li>
+    </ul>
+
+    <hr>
+    <p class="author-line"><strong>Author:</strong> Soumya Srujan Pati &nbsp;|&nbsp; <strong>Contact:</strong> soumyapati707@gmail.com</p>
+    <a class="back-link" href="javascript:history.back()">← Back to Portfolio</a>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Architecture of Intimacy | Soumya Srujan Pati</title>
+<style>
+  :root {
+    --ink: #0f172a;
+    --ink-soft: #334155;
+    --ink-mute: #64748b;
+    --surface: #ffffff;
+    --off: #f8fafc;
+    --border: #e2e8f0;
+    --primary-2: #7c3aed;
+    --primary-3: #065f46;
+    --radius: 12px;
+    --radius-lg: 20px;
+    --shadow: 0 2px 16px rgba(15,23,42,.07);
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-serif: Georgia, 'Times New Roman', serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body { font-family: var(--font-serif); background: var(--surface); color: var(--ink); line-height: 1.8; -webkit-font-smoothing: antialiased; }
+  .container { max-width: 820px; margin: 0 auto; padding: 40px 20px; }
+  .article-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 60px 70px; box-shadow: 0 2px 16px rgba(15,23,42,.07); }
+  .meta-tag { font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; color: var(--primary-2); margin-bottom: 16px; display: inline-block; }
+  h1 { font-size: 34px; line-height: 1.2; margin-bottom: 16px; color: var(--ink); }
+  h1 .subtitle { display: block; font-size: 17px; font-weight: 400; color: var(--ink-soft); margin-top: 8px; font-family: var(--font-sans); }
+  .meta-grid { display: flex; gap: 16px; margin-bottom: 32px; flex-wrap: wrap; }
+  .meta-item { padding: 6px 14px; border-radius: 99px; font-size: 12px; font-weight: 600; border: 1px solid var(--border); color: var(--ink-soft); background: var(--off); }
+  .meta-item.primary { border-color: var(--primary-2); color: var(--primary-2); background: rgba(124,58,237,.05); }
+  h2 { font-size: 21px; margin-top: 40px; margin-bottom: 12px; color: var(--primary-2); border-left: 4px solid var(--primary-2); padding-left: 14px; font-family: var(--font-sans); }
+  h3 { font-size: 17px; margin-top: 28px; margin-bottom: 8px; color: var(--ink-soft); }
+  p { margin: 14px 0; text-align: left; }
+  blockquote { border-left: 4px solid var(--primary-2); margin: 20px 0; padding: 12px 24px; background: var(--off); color: var(--ink-mute); font-style: italic; border-radius: 0 8px 8px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 24px 0; font-size: 13px; }
+  th { background: var(--primary-2); color: #ffffff; padding: 10px; text-align: left; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .5px; }
+  td { border: 1px solid var(--border); padding: 9px; vertical-align: top; }
+  tr:nth-child(even) { background: var(--off); }
+  .author-line { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 13px; color: var(--ink-mute); display: flex; gap: 20px; flex-wrap: wrap; }
+  .author-line strong { color: var(--ink); }
+  .back-link { margin-top: 32px; display: inline-flex; align-items: center; gap: 8px; color: var(--primary-2); font-weight: 600; text-decoration: none; font-size: 14px; }
+  .back-link:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .article-card { padding: 32px 24px; }
+    h1 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="article-card">
+    <span class="meta-tag">Professional Writing Portfolio</span>
+    <h1>The Architecture of Intimacy<br><span class="subtitle">Reflections on Trust, Fear, Expectations, and Affection</span></h1>
+    <div class="meta-grid">
+      <span class="meta-item primary">Creative Nonfiction</span>
+      <span class="meta-item">4 essays + editorial case study</span>
+      <span class="meta-item">Portfolio sample</span>
+      <span class="meta-item">Literary Journal</span>
+    </div>
+
+    <h2>I. On the Currency of Trust</h2>
+    <p>Trust is one of the quietest forms of intimacy. It does not arrive suddenly, nor can it be coerced by artificial urgency or working overtime on affection. It grows through time, consistency, and the quiet proofs people leave behind in ordinary moments.</p>
+    <p>Yet trust is also fragile. Sometimes we give it too quickly, especially when love makes us impatient. We mistake closeness for safety, confession for connection, and attention for loyalty. At other times, we guard our trust for years behind fortified walls, only to watch it fracture in the hands of someone we believed would never misuse it.</p>
+    <p>That is why broken trust cuts to the bone. It is not merely a private secret exposed to the light or a whispered promise abandoned. It is the sudden, violent collapse of the architecture we had built inside our minds to house another person.</p>
+    <p>Trust can be repaired in appearance. Polite conversations may resume; apologies may be exchanged; people may attempt to reconstruct the scaffolding of what existed before. But something fundamental shifts after betrayal. The memory preserves the fault line; the heart learns to hesitate.</p>
+    <p>Perhaps trust is not like glass, because glass can simply be replaced. Trust is more like a path walked through high grass for years. Once torn by a fissure, it can still be crossed, but every step reminds the traveler where the earth gave way.</p>
+
+    <h2>II. On Fear and the Architecture of Truth</h2>
+    <p>Fear is the unseen meridian of human action. It is neither pure virtue nor simple defect, but an amplifier: it converts the fragile into cowards and tempers the resolute into martyrs; it drives the mercenary to terror and steels the soldier to devotion.</p>
+    <p>Modern society fundamentally misinterprets fear because it diagnoses only its paralysis. Unchecked, fear is an intoxicating poison fed by self-deceit. We construct elaborate excuses to shield our fragile pride, and when those fragile walls crumble under pressure, we label the aftermath as inadequacy. Yet fear, when mastered, ceases to be an enemy and becomes discernment.</p>
+    <p>To govern fear, one must begin with unsparing self-knowledge. A person who has looked squarely at their own shortcomings cannot be blackmailed by the unknown. Peace is not the miraculous absence of terror; it is the refusal to accept the counterfeit comfort of lies.</p>
+
+    <h2>III. On Expectation and Karmic Equilibrium</h2>
+    <p>We enter the world with open hands and immediately begin demanding that reality conform to our ledger. We expect the companion to mirror our generosity, the employer to reward our silent toil, and the universe to compensate our goodwill with good fortune. When this expectation collapses—as it inevitably must—we confuse the disappointment of our fantasy with the cruelty of existence.</p>
+    <p>The ancient principle of karmic action does not promise that every good deed will be returned in kind by the recipient. It teaches that the deed itself is the reward. To act selflessly is to liberate oneself from the tyranny of the return. When you cease demanding gratitude, you strip disappointment of its sting.</p>
+
+    <h2>IV. On Affection and Resonance</h2>
+    <p>If fear is the armor of the self, affection is the quiet decision to unbuckle it. Affection is not the grandiose declaration of passion that demands an audience; it is the gentle, uncalculated kindness that warms the spaces between words. It is the language of the heart when speech is too clumsy, and the music that remains when all arguments have spent themselves.</p>
+
+    <h2>Editorial Case Study: From Raw Draft to Refined Prose</h2>
+    <table>
+      <thead><tr><th>Aspect</th><th>Original Unedited Draft (A Soul's Thought)</th><th>Revised Literary Edition</th></tr></thead>
+      <tbody>
+        <tr><td>Opening Premise</td><td>The highest form of intimacy is trust. Because it cannot be built overnight or by working extra hours on the relationships...</td><td>Trust is one of the quietest forms of intimacy. It does not arrive suddenly, nor can it be forced by effort alone...</td></tr>
+        <tr><td>Metaphor Strategy</td><td>They act like houseflies, carrying bacteria and viruses everywhere... Trust is like a mine... Trust is like wine...</td><td>Pruned chaotic mixed metaphors; anchored the piece in a singular, poignant image: a path walked for years.</td></tr>
+        <tr><td>Tone &amp; Register</td><td>Conversational, slightly defensive, colloquial phrasing.</td><td>Contemplative, stoic, emotionally resonant, and grammatically precise.</td></tr>
+      </tbody>
+    </table>
+
+    <hr>
+    <p class="author-line"><strong>Author:</strong> Soumya Srujan Pati &nbsp;|&nbsp; <strong>Contact:</strong> soumyapati707@gmail.com &nbsp;|&nbsp; <strong>Type:</strong> Creative Nonfiction</p>
+    <a class="back-link" href="javascript:history.back()">← Back to Portfolio</a>
+  </div>
+</div>
+</body>
+</html>
